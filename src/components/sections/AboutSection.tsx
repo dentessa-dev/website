@@ -53,7 +53,7 @@ export default function AboutSection() {
             </p>
 
             <p className="text-gray-600 text-base lg:text-lg leading-relaxed mb-6 lg:mb-8">
-              With over 12 years of clinical experience, Dr. Daksh specializes
+              Dr. Daksh specializes
               in advanced dental implant procedures, bringing precision and care
               to every patient.
             </p>
@@ -83,21 +83,14 @@ export default function AboutSection() {
               <div className="flex items-start gap-3">
                 <span className="w-2 h-2 bg-brand-blue rounded-full mt-2 shrink-0"></span>
                 <span className="text-gray-700 text-sm lg:text-base">
-                  Experienced clinician with over 11+years in dentistry with
-                  expertise in handling diagnosis, root canals, crowns,
-                  extractions, TMJ pain, minor oral surgery, esthetic dentistry,
-                  smile designing, prosthetic rehabilitation, complete dentures,
-                  pediatric and geriatric dentistry and all general dentistry
-                  procedures and their complications.
+                  Experienced clinician with over 12+years in dentistry 
                 </span>
               </div>
               <div className="flex items-start gap-3">
                 <span className="w-2 h-2 bg-brand-blue rounded-full mt-2 shrink-0"></span>
                 <span className="text-gray-700 text-sm lg:text-base">
-                  Specialised in simple/endosseous implants and specialised in
-                  zygomatic and pterygoid implants with brands like Israeli
-                  brands like Noris, Adin, MIS and South Korean brands like
-                  Osstem, Dentium, Dio and global brands like Straumann and
+                  Specialised in endosseous implants and specialised in
+                  zygomatic and pterygoid implants with brands Noris, Osstem, Straumann and
                   Nobel.
                 </span>
               </div>
@@ -111,16 +104,15 @@ export default function AboutSection() {
                 <span className="w-2 h-2 bg-brand-blue rounded-full mt-2 shrink-0"></span>
                 <span className="text-gray-700 text-sm lg:text-base">
                   1000+ implants in total and 100+ implants placed for
-                  underprivileged patients (volunteer work Acharya Tulsi jain
-                  charitable trust )
+                  underprivileged patients at Acharya Tulsi jain
+                  charitable trust.
                 </span>
               </div>
 
               <div className="flex items-start gap-3">
                 <span className="w-2 h-2 bg-brand-blue rounded-full mt-2 shrink-0"></span>
                 <span className="text-gray-700 text-sm lg:text-base">
-                  10+ clinics (Acura Dental care, Padmanabhanagar and MS Dental
-                  Nest, Konanakunte cross; to name a few), as a visiting dental
+                  10+ clinics as a visiting dental
                   implantologist
                 </span>
               </div>
@@ -128,8 +120,7 @@ export default function AboutSection() {
               <div className="flex items-start gap-3">
                 <span className="w-2 h-2 bg-brand-blue rounded-full mt-2 shrink-0"></span>
                 <span className="text-gray-700 text-sm lg:text-base">
-                  Visiting ex-assistant professor in department of Oral Medicine
-                  and Radiology at Sri Hasanamba Dental College and Hospital
+                  Previously worked at Sri Hasanamba Dental College and Hospital
                 </span>
               </div>
 

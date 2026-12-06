@@ -177,7 +177,7 @@ export default function HeroSection() {
 								href="#about"
 								className="border border-white/40 text-white hover:bg-white/10 px-6 py-3 rounded font-medium text-sm tracking-wide transition-colors text-center"
 							>
-								MEET DR. DAKSH
+								Meet DR. DAKSH
 							</a>
 						</div>
 
