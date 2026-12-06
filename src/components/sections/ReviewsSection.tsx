@@ -115,8 +115,8 @@ export default function ReviewsSection() {
 
 					<div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
 						{[
-							["/before1.jpeg", "/after1.png", "Treatment Result 1"],
-							["/before2.png", "/after2.jpeg", "Treatment Result 2"],
+							["/before1.webp", "/after1.webp", "Treatment Result 1"],
+							["/before2.webp", "/after2.webp", "Treatment Result 2"],
 						].map(([before, after, label]) => (
 							<div
 								key={label}
