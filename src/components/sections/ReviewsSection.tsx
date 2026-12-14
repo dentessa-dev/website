@@ -199,7 +199,7 @@ export default function ReviewsSection() {
 						</a>
 						<span className="text-gray-400">|</span>
 						<a
-							href="https://www.practo.com/bangalore/clinic/m-s-dental-care-2-konanakunte-1"
+							href="https://share.google/p2vdVVNObP0MmWZvj"
 							target="_blank"
 							rel="noopener noreferrer"
 							className="text-gray-600 hover:text-brand-blue font-light tracking-wider transition-colors"
